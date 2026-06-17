@@ -1,0 +1,13 @@
+{
+  "device": "cpu",
+  "seed": 2026,
+  "corpus": "fra-eng (ManyThings)",
+  "perplexite_finale": {
+    "rnn": 10.526725831512024,
+    "lstm": 13.194087590876089,
+    "gru": 11.231425021433116
+  },
+  "seq2seq_loss_finale": 1.4281057278636295,
+  "bleu_greedy": 15.97357760615681,
+  "bleu_beam": 15.97357760615681
+}

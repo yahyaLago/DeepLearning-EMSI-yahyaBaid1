@@ -1,0 +1,60 @@
+{
+  "partie1": {
+    "device": "cpu",
+    "seed": 2026,
+    "n_train": 426,
+    "n_val": 57,
+    "n_test": 86,
+    "hidden_layers": [
+      96,
+      48,
+      24
+    ],
+    "initialisations_val_acc": {
+      "normale": 0.9824561403508771,
+      "poids_unitaires": 0.8771929824561403,
+      "xavier_uniform": 0.9824561403508771
+    },
+    "test_metrics": {
+      "Sequential": {
+        "accuracy": 0.9534883720930233,
+        "precision": 0.9550931284857413,
+        "recall": 0.9534883720930233,
+        "f1": 0.9537543047854589
+      },
+      "Custom": {
+        "accuracy": 0.9883720930232558,
+        "precision": 0.9887244538407329,
+        "recall": 0.9883720930232558,
+        "f1": 0.9884072024476285
+      }
+    },
+    "checkpoint": "C:\\Users\\YOGA\\Desktop\\CNN\\checkpoints\\breast_cancer_mlp_state.pth"
+  },
+  "partie2": {
+    "device": "cpu",
+    "seed": 2026,
+    "train_subset": 10000,
+    "ecart_max_conv_manuel_pytorch": 0.0,
+    "test_acc_cnn": 0.5543,
+    "test_acc_mlp": 0.4724,
+    "experiences_architecturales": {
+      "config_reference": 0.4898,
+      "filtres_elargis": 0.5259,
+      "pointwise_mix": 0.454
+    }
+  },
+  "partie3": {
+    "device": "cpu",
+    "seed": 2026,
+    "corpus": "fra-eng (ManyThings)",
+    "perplexite_finale": {
+      "rnn": 10.526725831512024,
+      "lstm": 13.194087590876089,
+      "gru": 11.231425021433116
+    },
+    "seq2seq_loss_finale": 1.4281057278636295,
+    "bleu_greedy": 15.97357760615681,
+    "bleu_beam": 15.97357760615681
+  }
+}

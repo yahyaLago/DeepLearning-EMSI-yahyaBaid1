@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Datasets volumineux (téléchargés automatiquement au premier run)
+data_cifar/
+
+# Copie de référence locale (non nécessaire sur GitHub)
+_ref_example/
+
+# Notebooks d'exécution temporaires
+*.executed.ipynb

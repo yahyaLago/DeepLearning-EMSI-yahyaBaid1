@@ -1,0 +1,13 @@
+{
+  "device": "cpu",
+  "seed": 2026,
+  "train_subset": 10000,
+  "ecart_max_conv_manuel_pytorch": 0.0,
+  "test_acc_cnn": 0.5543,
+  "test_acc_mlp": 0.4724,
+  "experiences_architecturales": {
+    "config_reference": 0.4898,
+    "filtres_elargis": 0.5259,
+    "pointwise_mix": 0.454
+  }
+}
