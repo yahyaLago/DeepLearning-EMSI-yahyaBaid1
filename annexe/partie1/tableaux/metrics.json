@@ -16,16 +16,16 @@
   },
   "test_metrics": {
     "Sequential": {
-      "accuracy": 0.9534883720930233,
-      "precision": 0.9550931284857413,
-      "recall": 0.9534883720930233,
-      "f1": 0.9537543047854589
+      "accuracy": 0.9186046511627907,
+      "precision": 0.9183250358044056,
+      "recall": 0.9186046511627907,
+      "f1": 0.918332029490553
     },
     "Custom": {
-      "accuracy": 0.9883720930232558,
-      "precision": 0.9887244538407329,
-      "recall": 0.9883720930232558,
-      "f1": 0.9884072024476285
+      "accuracy": 0.9069767441860465,
+      "precision": 0.9084660327643488,
+      "recall": 0.9069767441860465,
+      "f1": 0.9055370985603545
     }
   },
   "checkpoint": "C:\\Users\\YOGA\\Desktop\\deep learning\\checkpoints\\breast_cancer_mlp_state.pth"

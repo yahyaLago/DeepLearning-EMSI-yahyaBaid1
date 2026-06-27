@@ -1,3 +1,21 @@
+
+MLP / CNN /RNN
+dataset description
+data visualisation
+data cleaning / preparation
+mlp architectures - 3 mlp
+training models
+evaluation
+syntheses
+
+
+
+
+
+
+
+
+
 # Deep Learning EMSI — Projet MLP, CNN et Seq2Seq
 
 **Auteur :** Yahya Baid  
